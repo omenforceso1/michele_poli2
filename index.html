@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Michèle POLI – Thérapie Holistique & Chamanisme</title>
+    <meta name="description" content="Soins énergétiques, chamanisme, guidances et formations à Bayonne avec Michèle Poli.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <!-- Polices élégantes -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Lato:wght@300;400;700&family=Great+Vibes&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-primary: #8F9779; /* Vert Sauge */
+            --color-secondary: #D4C5B0; /* Beige Doré */
+            --color-text: #4A4A4A;
+            --color-bg: #FAFAF9;
+        }
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: var(--color-bg);
+            color: var(--color-text);
+        }
+        h1, h2, h3, h4, .font-serif {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        .font-hand {
+            font-family: 'Great Vibes', cursive;
+        }
+        .text-gold {
+            color: #B08D55;
+        }
+        .bg-sage {
+            background-color: var(--color-primary);
+        }
+        /* Effet Parallaxe subtil */
+        .hero-section {
+            background-image: linear-gradient(rgba(255,255,255,0.3), rgba(250,250,249,1)), url('https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+        }
+        .service-card {
+            transition: all 0.4s ease;
+            border-bottom: 2px solid transparent;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-bottom: 2px solid var(--color-primary);
+            box-shadow: 0 20px 40px -10px rgba(0,0,0,0.05);
+        }
+        /* REMOVED .book-mockup CSS since we use a standard image */
+    </style>
+</head>
+<body class="antialiased selection:bg-[#D4C5B0] selection:text-white">
+
+    <!-- Navigation Épurée -->
+    <nav class="fixed w-full z-50 bg-[#FAFAF9]/90 backdrop-blur-md border-b border-[#E5E5E5] transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-serif tracking-widest text-gray-800 uppercase">
+                Michèle <span class="text-[#8F9779]">Poli</span>
+            </a>
+            
+            <!-- Menu Desktop -->
+            <div class="hidden lg:flex items-center space-x-8 text-xs uppercase tracking-[0.15em] font-bold text-gray-500">
+                <a href="#accueil" class="hover:text-[#8F9779] transition">Accueil</a>
+                <a href="#soins" class="hover:text-[#8F9779] transition">Soins</a>
+                <a href="#guidance" class="hover:text-[#8F9779] transition">Guidance</a>
+                <a href="#formations" class="hover:text-[#8F9779] transition">Formations</a>
+                <a href="#tarifs" class="hover:text-[#8F9779] transition">Tarifs</a>
+                <a href="#contact" class="px-6 py-2 bg-[#8F9779] text-white rounded-sm hover:bg-[#7A8266] transition">Contact</a>
+            </div>
+
+            <!-- Mobile Burger -->
+            <button class="lg:hidden text-2xl text-gray-600">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header id="accueil" class="hero-section min-h-screen flex items-center justify-center text-center px-4 relative">
+        <div class="max-w-4xl z-10 pt-20">
+            <p class="text-[#8F9779] uppercase tracking-[0.3em] text-sm font-bold mb-6 animate-fade-in-up">Thérapie Holistique</p>
+            <h1 class="text-6xl md:text-8xl text-gray-800 mb-8 leading-tight font-light">
+                Guérisseuse de <span class="italic font-serif text-[#B08D55]">l'âme</span>
+            </h1>
+            <div class="w-24 h-[1px] bg-gray-300 mx-auto mb-8"></div>
+            <p class="text-xl md:text-2xl text-gray-600 font-light italic mb-12">
+                « On rencontre sa destinée souvent par les chemins <br class="hidden md:block"> qu'on prend pour l'éviter. »
+                <span class="block text-sm mt-4 not-italic uppercase tracking-widest text-gray-400">— Jean de la Fontaine</span>
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-6">
+                <a href="#soins" class="px-10 py-4 bg-[#8F9779] text-white uppercase tracking-widest text-xs font-bold hover:bg-[#7A8266] transition shadow-lg">Découvrir mes soins</a>
+                <a href="#contact" class="px-10 py-4 border border-gray-400 text-gray-600 uppercase tracking-widest text-xs font-bold hover:border-[#8F9779] hover:text-[#8F9779] transition">Prendre Rendez-vous</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECTION PRÉSENTATION (Le "Je") -->
+    <section class="py-24 bg-white relative overflow-hidden">
+        <div class="container mx-auto px-6 md:px-12 flex flex-col md:flex-row items-center gap-16">
+            <div class="md:w-1/2 relative">
+                <!-- Image placeholder stylisée -->
+                <div class="aspect-[3/4] bg-gray-100 relative z-10 overflow-hidden shadow-2xl">
+                    <img src="soin_energetique.webp" alt="Michèle Poli Portrait" class="w-full h-full object-cover opacity-90 hover:scale-105 transition duration-700">
+                </div>
+                <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-[#F5F3EF] -z-0"></div>
+                <div class="absolute -top-10 -left-10 w-40 h-40 border border-[#D4C5B0] -z-0"></div>
+            </div>
+            <div class="md:w-1/2">
+                <h2 class="text-5xl font-serif text-gray-800 mb-8">Bienvenue dans <br><span class="italic text-[#B08D55]">mon univers</span></h2>
+                <p class="text-gray-600 leading-relaxed mb-6 text-lg font-light">
+                    Je suis <strong>Michèle Poli</strong>. Je vous propose un espace de bien-être et de transformation pour vous reconnecter à votre essence. 
+                </p>
+                <p class="text-gray-600 leading-relaxed mb-8 text-lg font-light">
+                    Mon approche est simple : <strong>je vous accompagne</strong> là où vous en avez besoin. Que ce soit pour apaiser une douleur physique, libérer un blocage émotionnel profond ou trouver des réponses sur votre chemin de vie. J'utilise mes capacités de Chamane et d'énergéticienne pour vous aider à retrouver votre souveraineté.
+                </p>
+                <!-- Signature Manuscrite (Police Google Font) -->
+                <div class="text-4xl text-[#B08D55] font-hand opacity-90 transform -rotate-2 mt-8">
+                    Michèle Poli
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LES 3 PORTES (SERVICES) -->
+    <section id="soins" class="py-28 bg-[#FAFAF9]">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-20">
+                <span class="text-[#8F9779] uppercase tracking-[0.2em] text-xs font-bold">Mes Services</span>
+                <h2 class="text-4xl md:text-5xl font-serif mt-3 text-gray-800">Comment puis-je vous aider ?</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- CARTE 1 : SOINS ÉNERGÉTIQUES -->
+                <div class="service-card bg-white p-10 shadow-sm relative group">
+                    <div class="text-[#B08D55] text-4xl mb-6 group-hover:scale-110 transition duration-300"><i class="fas fa-hands-holding-circle"></i></div>
+                    <h3 class="text-2xl font-serif text-gray-800 mb-4">Soins Énergétiques & Magnétisme</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-6 border-l-2 border-[#8F9779] pl-4">
+                        "Soulager les maux physiques, apaiser, rééquilibrer nos énergies et rétablir le bien-être intérieur."
+                    </p>
+                    <ul class="space-y-3 text-sm text-gray-600 mb-8">
+                        <li class="flex items-start"><span class="text-[#8F9779] mr-2">•</span> Soin énergétique complet</li>
+                        <li class="flex items-start"><span class="text-[#8F9779] mr-2">•</span> <strong>Coupe-Feu</strong> (Brûlures, Radiothérapie)</li>
+                        <li class="flex items-start"><span class="text-[#8F9779] mr-2">•</span> Désenvoûtement & Exorcisme</li>
+                        <li class="flex items-start"><span class="text-[#8F9779] mr-2">•</span> Libération des traumas</li>
+                    </ul>
+                </div>
+
+                <!-- CARTE 2 : TAMBOUR CHAMANIQUE -->
+                <div class="service-card bg-white p-10 shadow-sm relative group mt-0 md:-mt-8">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-[#8F9779]"></div> <!-- Accent vert -->
+                    <div class="text-[#8F9779] text-4xl mb-6 group-hover:scale-110 transition duration-300"><i class="fas fa-drum"></i></div>
+                    <h3 class="text-2xl font-serif text-gray-800 mb-4">Soins au Tambour Chamanique</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-6 border-l-2 border-[#B08D55] pl-4">
+                        "Là où un soin énergétique ne suffit pas, le tambour permet d'aller en profondeur et de voyager à travers les mondes."
+                    </p>
+                    <ul class="space-y-3 text-sm text-gray-600 mb-8">
+                        <li class="flex items-start"><span class="text-[#B08D55] mr-2">•</span> Recouvrement d'âme</li>
+                        <li class="flex items-start"><span class="text-[#B08D55] mr-2">•</span> Libération d'entités & Démons</li>
+                        <li class="flex items-start"><span class="text-[#B08D55] mr-2">•</span> Purification des lieux</li>
+                        <li class="flex items-start"><span class="text-[#B08D55] mr-2">•</span> Ancrage profond</li>
+                    </ul>
+                </div>
+
+                <!-- CARTE 3 : GUIDANCE & COACHING -->
+                <div id="guidance" class="service-card bg-white p-10 shadow-sm relative group">
+                    <div class="text-[#B08D55] text-4xl mb-6 group-hover:scale-110 transition duration-300"><i class="fas fa-eye"></i></div>
+                    <h3 class="text-2xl font-serif text-gray-800 mb-4">Guidances & Accompagnement</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-6 border-l-2 border-[#8F9779] pl-4">
+                        "Besoin d'un éclairage ? Je vous guide à travers mes ressentis pour éclairer votre route."
+                    </p>
+                    <ul class="space-y-3 text-sm text-gray-600 mb-8">
+                        <li class="flex items-start"><span class="text-[#8F9779] mr-2">•</span> Guidance intuitive (avec/sans supports)</li>
+                        <li class="flex items-start"><span class="text-[#8F9779] mr-2">•</span> Coaching de vie</li>
+                        <li class="flex items-start"><span class="text-[#8F9779] mr-2">•</span> Aide à la décision</li>
+                        <li class="flex items-start"><span class="text-[#8F9779] mr-2">•</span> Retrouver sa légitimité</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FORMATIONS (Sans image) -->
+    <section id="formations" class="py-24 bg-[#F5F3EF] border-y border-gray-100">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <div class="text-center">
+                <span class="text-[#B08D55] uppercase tracking-[0.2em] text-xs font-bold">Transmission</span>
+                <h2 class="text-4xl font-serif text-gray-800 mt-2 mb-10">Formations & Initiations</h2>
+            </div>
+
+            <p class="text-gray-600 mb-10 font-light text-center max-w-3xl mx-auto">
+                Vous êtes appelés par la guérison holistique ou les arts divinatoires mais vous doutez ? Mes formations ont pour but de vous donner <strong>connaissances, confiance et légitimité</strong>.
+            </p>
+
+            <!-- Liste des formations centrée -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                <div class="p-6 bg-white shadow-lg border-l-4 border-[#8F9779] transition hover:shadow-xl">
+                    <i class="fas fa-hand-sparkles text-4xl text-[#8F9779] mb-4 block"></i>
+                    <h4 class="font-bold text-gray-800 text-lg mb-1">Initiations Reiki Usui</h4>
+                    <p class="text-sm text-gray-500">Tous niveaux, du Shoden au Maître. Apprenez à canaliser l'énergie universelle de vie.</p>
+                </div>
+                <div class="p-6 bg-white shadow-lg border-l-4 border-[#B08D55] transition hover:shadow-xl">
+                    <i class="fas fa-shield-alt text-4xl text-[#B08D55] mb-4 block"></i>
+                    <h4 class="font-bold text-gray-800 text-lg mb-1">Formation à la Protection</h4>
+                    <p class="text-sm text-gray-500">Techniques avancées pour se protéger des énergies et entités néfastes.</p>
+                </div>
+                <div class="p-6 bg-white shadow-lg border-l-4 border-[#8F9779] transition hover:shadow-xl">
+                    <i class="fas fa-magic text-4xl text-[#8F9779] mb-4 block"></i>
+                    <h4 class="font-bold text-gray-800 text-lg mb-1">Guidance & Guérison</h4>
+                    <p class="text-sm text-gray-500">Développez votre intuition et vos capacités de guérison intérieure et extérieure.</p>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center">
+                <span class="text-xs uppercase tracking-widest text-gray-400">Disponible en Présentiel (Bayonne) & Visioconférence</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIVRE + TARIFS (Livre mis à jour avec lien Amazon) -->
+    <section id="tarifs" class="py-24 bg-[#2C2C2C] text-[#FAFAF9]">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+                
+                <!-- Bloc Livre (avec lien Amazon) -->
+                <div class="flex flex-col items-center justify-center text-center">
+                    <!-- Image du livre (Utilisation d'un placeholder fiable que l'utilisateur peut remplacer) -->
+                    <a href="https://www.amazon.fr/REVELATIONS-Mich%C3%A8le-POLI/dp/B0DT9K63L5" target="_blank" rel="noopener noreferrer" class="mb-6 block transition duration-300 hover:scale-[1.02] transform shadow-2xl">
+                        <!-- 
+                            NOTE POUR LA MISE À JOUR : 
+                            Pour utiliser votre image locale, remplacez le 'src' ci-dessous par : 
+                            src="revelations_couverture.jpg" (ou le nom exact de votre fichier) 
+                        -->
+                        <img src="livre_revelation.jpg" 
+                             alt="Couverture du livre RÉVÉLATIONS de Michèle Poli" 
+                             class="w-44 h-auto object-cover border border-gray-700 mx-auto"
+                        >
+                    </a>
+                    
+                    <h3 class="text-3xl font-serif text-white mb-4">Mon Livre : <span class="text-[#B08D55]">RÉVÉLATIONS</span></h3>
+                    <p class="text-gray-400 mb-8 font-light max-w-sm">
+                        Découvrez mon récit, fruit de mon parcours initiatique et écrit en totale canalisation.
+                    </p>
+                    <a href="https://www.amazon.fr/REVELATIONS-Mich%C3%A8le-POLI/dp/B0DT9K63L5" target="_blank" rel="noopener noreferrer" class="px-8 py-3 bg-[#B08D55] text-white uppercase tracking-widest text-xs font-bold rounded hover:bg-[#997C4D] transition shadow-lg">
+                        Commander sur Amazon <i class="fab fa-amazon ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- Bloc Tarifs -->
+                <div>
+                    <h3 class="text-3xl font-serif mb-8 text-white">Tarifs des Séances</h3>
+                    <div class="space-y-6">
+                        <div class="flex justify-between items-end border-b border-gray-700 pb-2">
+                            <div>
+                                <h4 class="font-bold text-lg">Soin Énergétique / Coupe-feu</h4>
+                                <span class="text-xs text-gray-500 uppercase tracking-widest">Durée : 1h - 1h30</span>
+                            </div>
+                            <span class="text-2xl font-serif text-[#B08D55]">65 €</span>
+                        </div>
+                        
+                        <div class="flex justify-between items-end border-b border-gray-700 pb-2">
+                            <div>
+                                <h4 class="font-bold text-lg">Désenvoûtement / Exorcisme</h4>
+                                <span class="text-xs text-gray-500 uppercase tracking-widest">Nettoyage profond (1h30 env.)</span>
+                            </div>
+                            <span class="text-2xl font-serif text-[#B08D55]">95 €</span>
+                        </div>
+
+                        <div class="flex justify-between items-end border-b border-gray-700 pb-2">
+                            <div>
+                                <h4 class="font-bold text-lg">Guidance & Coaching</h4>
+                                <span class="text-xs text-gray-500 uppercase tracking-widest">Accompagnement (1h30 - 2h)</span>
+                            </div>
+                            <span class="text-2xl font-serif text-[#B08D55]">95 €</span>
+                        </div>
+                    </div>
+                    <div class="mt-8 p-4 bg-white/5 border border-white/10 rounded">
+                        <p class="text-gray-400 text-sm italic">
+                            <i class="fas fa-info-circle mr-2 text-[#B08D55]"></i>
+                            ATTENTION. Il n'existe aucune contre-indication aux soins énergétiques.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER / CONTACT -->
+    <footer id="contact" class="bg-[#FAFAF9] pt-20 pb-10 border-t border-[#E5E5E5]">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+                
+                <!-- Contact Info -->
+                <div class="text-center md:text-left">
+                    <h4 class="text-xl font-serif text-gray-800 mb-6">Contact</h4>
+                    <p class="mb-2"><a href="tel:0634255434" class="hover:text-[#8F9779]">06 34 25 54 34</a></p>
+                    <p class="mb-4"><a href="mailto:contact@michelepoli.com" class="hover:text-[#8F9779]">contact@michelepoli.com</a></p>
+                    <address class="not-italic text-gray-500 font-light">
+                        24 rue Sergent Marcel DUHAU<br>
+                        Résidence Le Carré de l'ADOUR<br>
+                        64100 BAYONNE
+                    </address>
+                </div>
+
+                <!-- Citation Fin -->
+                <div class="text-center flex flex-col items-center justify-center">
+                    <i class="fas fa-quote-left text-3xl text-[#E5E5E5] mb-4"></i>
+                    <p class="font-serif text-2xl text-gray-800 italic mb-4">
+                        « Entretenez l'impossible, <br>l'impossible fera le reste. »
+                    </p>
+                    <span class="text-xs uppercase tracking-widest text-gray-400">— François Caries</span>
+                </div>
+
+                <!-- Horaires -->
+                <div class="text-center md:text-right">
+                    <h4 class="text-xl font-serif text-gray-800 mb-6">Horaires</h4>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li class="flex justify-between md:justify-end gap-4"><span>Lundi</span> <span>14:00 - 19:00</span></li>
+                        <li class="flex justify-between md:justify-end gap-4"><span>Mar - Ven</span> <span>10:00 - 19:00</span></li>
+                        <li class="flex justify-between md:justify-end gap-4"><span>Samedi</span> <span>10:00 - 13:00</span></li>
+                        <li class="flex justify-between md:justify-end gap-4 text-red-300"><span>Dimanche</span> <span>Fermé</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-200 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-400 uppercase tracking-widest">
+                <p>&copy; 2024 Michèle Poli - Tous droits réservés.</p>
+                <div class="space-x-4 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-gray-600">Mentions Légales</a>
+                    <a href="#" class="hover:text-gray-600">Facebook</a>
+                    <a href="#" class="hover:text-gray-600">Instagram</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
